@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GenStyle AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>GenStyle AI</h1>
+
+    <form id="styleForm">
+        <input type="number" name="age" placeholder="Age" required>
+
+        <select name="gender">
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <input type="text" name="occasion" placeholder="Occasion" required>
+
+        <select name="style">
+            <option>Casual</option>
+            <option>Formal</option>
+            <option>Semi-formal</option>
+            <option>Traditional</option>
+        </select>
+
+        <input type="text" name="season" placeholder="Season">
+
+        <input type="text" name="budget" placeholder="Budget Range">
+
+        <button type="submit">Generate Style</button>
+    </form>
+
+    <div id="result">
+        <h2>Recommendation</h2>
+        <p id="textOutput"></p>
+        <img id="imageOutput" />
+    </div>
+</div>
+
+<script src="static.js"></script>
+</body>
+</html>
